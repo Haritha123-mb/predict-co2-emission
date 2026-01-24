@@ -13,7 +13,7 @@ This project builds and evaluates regression models to estimate CO₂ emissions 
 ## Notebooks  
 | Notebook | Colab | Kaggle |
 | --- | --- | --- |
-| CO₂ Emission | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/d0r1h/CO2-Emission-by-Cars/blob/main/notebook/co2-emission-by-cars.ipynb) | [![Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/undersc0re/co2-emission-by-cars) |  
+| CO₂ Emission | [![Open In Colab]() | [![Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/undersc0re/co2-emission-by-cars) |  
 
 ## Models  
 - OLS Regression  
